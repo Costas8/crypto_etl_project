@@ -26,3 +26,7 @@ logs/
 # Mac / Windows system files
 .DS_Store
 Thumbs.db
+
+# Tests
+tests/
+kaggle_test.py
