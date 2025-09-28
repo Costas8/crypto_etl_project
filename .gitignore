@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.env
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Kaggle API key
+.kaggle/
+
+# Database files
+*.db
+
+# Logs
+logs/
+
+# VS Code settings
+.vscode/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
